@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Preload critical fonts */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyeMZhrib2Bg-4.woff2') format('woff2');
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@layer components {
+  /* Gradients de fond */
+  .gradient-bg {
+    background: linear-gradient(135deg, #242E5D 0%, #2454A0 100%);
+  }
+  
+  .gradient-bg-turquoise {
+    background: linear-gradient(135deg, #2AAFE5 0%, #5ABCB6 100%);
+  }
+  
+  .bg-services-gradient {
+    background: linear-gradient(135deg, rgb(42, 176, 229) 0%, rgb(90, 188, 181) 100%);
+  }
+  
+  .gradient-bg-red {
+    background: linear-gradient(135deg, #E10A17 0%, #E4087E 100%);
+  }
+  
+  /* Gradients combinés pour effets spéciaux */
+  .gradient-bg-hero {
+    background: linear-gradient(135deg, #242E5D 0%, #2454A0 60%, #2AAFE5 100%);
+  }
+  
+  .gradient-bg-cta {
+    background: linear-gradient(135deg, #E10A17 0%, #E4087E 100%);
+  }
+  
+  /* Couleurs de fond pour les foregrounds du hero */
+  .bg-hero-navy {
+    background-color: #242E5D !important;
+  }
+  
+  .bg-hero-turquoise {
+    background-color: #2AAFE5 !important;
+  }
+  
+  .bg-hero-red {
+    background-color: #E10A17 !important;
+  }
+  
+  /* Gradients de texte */
+  .text-gradient {
+    background: linear-gradient(135deg, #242E5D, #2454A0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .text-gradient-turquoise {
+    background: linear-gradient(135deg, #2AAFE5, #5ABCB6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .text-gradient-red {
+    background: linear-gradient(135deg, #E10A17, #E4087E);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .shadow-omega {
+    box-shadow: 0 10px 40px rgba(36, 46, 93, 0.15);
+  }
+  
+  .card-hover {
+    transition: all 0.3s ease;
+  }
+  
+  .card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 60px rgba(36, 46, 93, 0.15);
+  }
+  
+  /* Animations pour le hero slider */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes slideUp {
+    from { 
+      opacity: 0; 
+      transform: translateY(30px); 
+    }
+    to { 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+  }
+  
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  @keyframes slideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  @keyframes zoomIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  @keyframes fadeInBlur {
+    from {
+      opacity: 0;
+      filter: blur(8px);
+    }
+    to {
+      opacity: 1;
+      filter: blur(0);
+    }
+  }
+  
+  .animate-fadeIn {
+    animation: fadeIn 1s ease-out;
+  }
+  
+  .animate-slideUp {
+    animation: slideUp 0.8s ease-out;
+  }
+  
+  .animate-slideInRight {
+    animation: slideInRight 0.8s ease-out;
+  }
+  
+  .animate-slideInLeft {
+    animation: slideInLeft 0.8s ease-out;
+  }
+  
+  .animate-zoomIn {
+    animation: zoomIn 0.8s ease-out;
+  }
+  
+  .animate-fadeInBlur {
+    animation: fadeInBlur 1s ease-out;
+  }
+}
